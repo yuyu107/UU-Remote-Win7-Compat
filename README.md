@@ -62,7 +62,7 @@
 C:\Program Files\Netease\GameViewer\GameViewer.exe
                          ↑ 安装根部的启动器（实测约 10 MB），不是补丁目标
 
-C:\Program Files\Netease\GameViewer\1.0.0.0\GameViewer.exe
+C:\Program Files\Netease\GameViewer\bin\GameViewer.exe
                                  ↑ 版本子目录中的客户端主体（实测约 70 MB）
 ```
 
