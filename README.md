@@ -5,6 +5,12 @@
 > [!IMPORTANT]
 > 这是社区兼容性项目，**不是网易 UU 官方补丁**。项目不附带 UU 远程安装包、`GameViewer.exe` 或其他官方二进制文件；请自行合法获取客户端。补丁会使被修改 EXE 的数字签名失效，使用前务必备份。
 
+## 关联项目：StarDesk（UU 远程海外版）
+
+如果你使用的是 UU 远程的海外版 **StarDesk**，请前往独立项目 [StarDesk-LegacyWindows-Compat](https://github.com/yuyu107/StarDesk-LegacyWindows-Compat)（[下载补丁](https://github.com/yuyu107/StarDesk-LegacyWindows-Compat/releases)）。该项目针对 Windows 7、8、8.1 x64，解决 StarDesk 因缺少 `GetDpiForWindow` 无法启动的问题，并对 Win7 发起远控的兼容性问题提供修复，无需 VXKex。Win7 和 Win8.1 已验证启动及远程画面显示，Win8 为实验性支持、尚未实测；完整键鼠控制及音频等功能仍待全面验证。
+
+**国内版 UU 远程与海外版 StarDesk 的补丁不可混用。** 本仓库继续维护国内版 UU 远程的兼容性工具。
+
 ## Windows 7 兼容性（请先确认系统位数）
 
 | 系统 | 当前补丁支持情况 | 原因 |
