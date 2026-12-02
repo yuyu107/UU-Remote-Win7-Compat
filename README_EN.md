@@ -4,6 +4,12 @@ Community research utility to test the **client-side OS-version checks** that pr
 
 **Not affiliated with or endorsed by NetEase or UU Remote.** This repository contains scripts and documentation only; it never distributes any proprietary UU Remote binary.
 
+## Related project: StarDesk (international edition of UU Remote)
+
+If you use **StarDesk**, the international edition of UU Remote, see the separate [StarDesk-LegacyWindows-Compat](https://github.com/yuyu107/StarDesk-LegacyWindows-Compat) project ([download the patch](https://github.com/yuyu107/StarDesk-LegacyWindows-Compat/releases)). It targets Windows 7, 8 and 8.1 x64, addressing the missing `GetDpiForWindow` startup dependency and the Windows 7 remote-session initiation compatibility issue without VXKex. Startup and remote screen viewing have been verified on Windows 7 and 8.1. Windows 8 support is experimental and untested; full input and audio functionality have not been comprehensively verified.
+
+**The patches for the Chinese edition of UU Remote and StarDesk are not interchangeable.** This repository remains dedicated to the Chinese edition.
+
 ## Windows 7 compatibility — please check your system architecture
 
 | Operating system | Status | Reason |
